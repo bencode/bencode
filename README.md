@@ -16,6 +16,7 @@ After a decade of publishing platforms, now building tools for AI agents — to 
 | [baton](https://github.com/bencode/baton) | Agent collaboration engine — workers pick up requirements & tasks in git worktrees; humans join from web, DingTalk, or Feishu |
 | [Isbell](https://github.com/bencode/Isbell) | Reach the AI agents on your Macs from any browser — one board for every session; chat, watch, or take over any terminal (early development) |
 | [jun](https://github.com/bencode/jun) | Native macOS workspace for terminal coding agents — Claude Code, Codex and pi side by side across projects, on GPU terminals with no WebView (first release) |
+| [Kan](https://github.com/bencode/Kan) | An agent-friendly macOS browser with memory — you and your agent find, organize, analyze and keep what you read on the web, and every visit and mark is remembered. The core stays small: every feature is a plugin, and the agent you work with can write new ones itself, so the browser evolves with you (early prototype) |
 | [sumi](https://github.com/bencode/sumi) | Mermaid diagrams laid out in pure Go — a scene of paths and text your program draws on any backend or as SVG (0.x) |
 | [roost](https://github.com/bencode/roost) | Write React apps in Scheme, compiled to WebAssembly with Guile Hoot (working prototype) |
 
