@@ -29,7 +29,7 @@ After a decade of publishing platforms, now building tools for AI agents — to 
 
 #### Reading
 
-- [Brain](https://brain.qijun.io/) — A public knowledge base of what I read into: source-code deep dives and systems notes, kept as plain Markdown and read with Gamma Reader.
+- [Lab](https://lab.qijun.io/) — Software, security and math, relearned from the standards and original sources, with runnable labs. Plain Markdown, read with Gamma Reader.
 
 #### Maintained
 
